@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawkins Lab - Unauthorized Terminal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- BASE64_CLUE: MTk4NQ== -->
+</head>
+<body>
+    <div class="scanline"></div>
+    <div class="container">
+        <header class="terminal-header">
+            <h1>HAWKINS LAB - UNAUTHORIZED ACCESS TERMINAL</h1>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">CONNECTED</span>
+            </div>
+        </header>
+        
+        <div class="terminal-window">
+            <div class="terminal-output" id="output">
+                <div class="terminal-line">
+                    <span class="prompt">hawkins@lab:~$</span>
+                    <span class="welcome-text">Initializing terminal...</span>
+                </div>
+                <div class="terminal-line">
+                    <span class="system-message">[SYSTEM] Unauthorized access detected. Proceed with caution.</span>
+                </div>
+            </div>
+            
+            <div class="terminal-input-line">
+                <span class="prompt">hawkins@lab:~$</span>
+                <input type="text" 
+                       id="commandInput" 
+                       class="command-input" 
+                       autocomplete="off" 
+                       spellcheck="false"
+                       placeholder="">
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/terminal.js"></script>
+</body>
+</html>
+
